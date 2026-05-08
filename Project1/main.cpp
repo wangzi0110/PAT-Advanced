@@ -11,7 +11,7 @@ int main()
     string num = to_string(c);
     string res;
 
-    for (int i = num.size() - 1, j = 0; i >= 0; i--)
+    for (int i = num.size() - 1, j = 0;i >= 0;i--)
     {
         res = string(1, num[i]) + res;
         j++;
